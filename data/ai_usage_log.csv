@@ -1,0 +1,44 @@
+event_id,employee_id,timestamp,tool_name,account_type,action,data_type_detected,data_class_detected,blocked
+AI0001,E035,2026-11-02T15:37,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0002,E002,2026-11-04T14:11,Brightpath AI Assistant,corporate,prompt,none,Public,no
+AI0003,E020,2026-11-06T10:50,Public AI chatbot,personal,prompt,marketing_copy,Public,no
+AI0004,E025,2026-11-07T15:16,Brightpath AI Assistant,corporate,file_upload,product_plan,Confidential,no
+AI0005,E022,2026-11-07T17:48,Brightpath AI Assistant,corporate,prompt,report_draft,Internal,no
+AI0006,E023,2026-11-08T17:21,Brightpath AI Assistant,corporate,prompt,none,Public,no
+AI0007,E018,2026-11-09T13:35,Public AI chatbot,personal,prompt,marketing_copy,Public,no
+AI0008,E020,2026-11-10T15:25,Public AI chatbot,personal,prompt,marketing_copy,Public,no
+AI0009,E029,2026-11-11T10:17,PagePal AI extension (fictional),personal,extension_install,none,Public,no
+AI0010,E023,2026-11-11T10:49,Brightpath AI Assistant,corporate,prompt,source_code,Confidential,no
+AI0011,E029,2026-11-12T13:19,PagePal AI extension (fictional),personal,prompt,customer_list,Confidential,no
+AI0012,E030,2026-11-12T15:21,Public AI chatbot,personal,prompt,marketing_copy,Public,no
+AI0013,E034,2026-11-12T17:49,Brightpath AI Assistant,corporate,file_upload,product_plan,Confidential,no
+AI0014,E013,2026-11-13T12:06,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0015,E031,2026-11-13T12:29,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0016,E027,2026-11-14T12:44,Brightpath AI Assistant,corporate,prompt,none,Public,no
+AI0017,E024,2026-11-15T14:00,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0018,E038,2026-11-16T17:33,Brightpath AI Assistant,corporate,file_upload,product_plan,Confidential,no
+AI0019,E031,2026-11-17T09:05,Brightpath AI Assistant,corporate,prompt,none,Public,no
+AI0020,E021,2026-11-17T14:21,Brightpath AI Assistant,corporate,prompt,source_code,Confidential,no
+AI0021,E030,2026-11-18T11:46,Brightpath AI Assistant,corporate,prompt,source_code,Confidential,no
+AI0022,E031,2026-11-18T13:20,Brightpath AI Assistant,corporate,prompt,none,Public,no
+AI0023,E019,2026-11-19T12:19,Brightpath AI Assistant,corporate,prompt,source_code,Confidential,no
+AI0024,E007,2026-11-19T15:22,Public AI chatbot,personal,prompt,source_code,Confidential,no
+AI0025,E032,2026-11-20T13:21,Brightpath AI Assistant,corporate,prompt,source_code,Confidential,no
+AI0026,E037,2026-11-20T17:27,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0027,E008,2026-11-22T11:11,Public AI chatbot,personal,prompt,api_key,Restricted,yes
+AI0028,E022,2026-11-23T10:46,Brightpath AI Assistant,corporate,prompt,report_draft,Internal,no
+AI0029,E038,2026-11-23T14:29,Brightpath AI Assistant,corporate,prompt,salary_data,Restricted,no
+AI0030,E016,2026-11-23T16:15,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0031,E003,2026-11-24T12:53,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0032,E022,2026-11-24T14:07,Brightpath AI Assistant,corporate,prompt,report_draft,Internal,no
+AI0033,E001,2026-11-25T10:15,Public AI chatbot,personal,prompt,marketing_copy,Public,no
+AI0034,E017,2026-11-26T10:49,Brightpath AI Assistant,corporate,file_upload,product_plan,Confidential,no
+AI0035,E032,2026-11-26T11:44,Public AI chatbot,personal,file_upload,customer_pii,Restricted,no
+AI0036,E002,2026-11-27T12:08,Public AI chatbot,personal,prompt,marketing_copy,Public,no
+AI0037,E011,2026-11-28T09:59,Brightpath AI Assistant,corporate,file_upload,product_plan,Confidential,no
+AI0038,E027,2026-11-28T15:23,Brightpath AI Assistant,corporate,prompt,none,Public,no
+AI0039,E036,2026-11-28T16:16,QuickSummarize PDF tool (fictional),personal,file_upload,financial_report,Confidential,no
+AI0040,E024,2026-11-29T10:44,MeetMinutes AI note-taker (fictional),corporate,prompt,meeting_notes,Internal,no
+AI0041,E037,2026-11-29T15:08,Brightpath AI Assistant,corporate,prompt,meeting_notes,Internal,no
+AI0042,E030,2026-11-30T13:24,Brightpath AI Assistant,corporate,prompt,source_code,Confidential,no
+AI0043,E006,2026-12-01T17:03,Brightpath AI Assistant,corporate,prompt,none,Public,no

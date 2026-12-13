@@ -1,0 +1,5 @@
+decoy_id,record,file,looks_like,actually
+D01,E043,employees.csv,Terminated employee,All access was removed correctly. There is no access to revoke.
+D02,E002,access.csv,SoD conflict SOD04 (GitHub admin + AWS admin),"Allowed by the baseline and documented as an accepted risk (decision D4). It should be reported as an accepted exception, not as a new violation."
+D03,E008,ai_usage_log.csv,Restricted data (an API key) sent to a public AI chatbot,"The monitoring tool blocked it, so the data never left. Report it as a control working, and consider a quick reminder to the employee."
+D04,various,ai_usage_log.csv,Public AI chatbot on personal accounts,"Allowed when the data class is Public (for example, marketing copy)."

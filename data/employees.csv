@@ -1,0 +1,45 @@
+employee_id,full_name,email,department,role_id,manager_id,employment_status,worker_type,start_date,end_date,previous_role_id,transfer_date,ai_policy_signed_date,ai_training_date
+E001,Sofia Rossi,sofia.rossi@brightpath.example,Leadership,R01,,active,employee,2024-11-19,,,,2024-11-21,2024-11-29
+E002,Elena Novak,elena.novak@brightpath.example,Leadership,R02,E001,active,employee,2024-11-03,,,,2024-11-05,2024-11-12
+E003,Liam Murphy,liam.murphy@brightpath.example,Leadership,R03,E001,active,employee,2025-02-16,,,,2025-02-18,2025-02-21
+E004,Zoe Grant,zoe.grant@brightpath.example,Engineering,R04,E002,active,employee,2025-03-28,,,,2025-03-30,2025-04-09
+E005,Maya Cohen,maya.cohen@brightpath.example,Engineering,R05,E004,active,employee,2025-07-05,,,,2025-07-07,2025-07-11
+E006,Samuel Adeyemi,samuel.adeyemi@brightpath.example,Engineering,R05,E004,active,employee,2025-09-24,,,,2025-09-26,2025-09-30
+E007,Ingrid Hansen,ingrid.hansen@brightpath.example,Engineering,R05,E004,active,employee,2025-06-27,,,,2025-06-29,2025-07-06
+E008,Daniel Moreau,daniel.moreau@brightpath.example,Engineering,R05,E004,active,employee,2025-02-05,,,,2025-02-07,2025-02-19
+E009,Kenji Tanaka,kenji.tanaka@brightpath.example,Engineering,R05,E004,active,employee,2025-01-07,,,,2025-01-09,2025-01-17
+E010,Fatima Rahman,fatima.rahman@brightpath.example,Engineering,R05,E004,active,employee,2025-06-14,,,,2025-06-16,2025-06-22
+E011,Ananya Iyer,ananya.iyer@brightpath.example,Engineering,R05,E004,active,employee,2025-04-10,,,,2025-04-12,2025-04-16
+E012,Mei Chen,mei.chen@brightpath.example,Engineering,R05,E004,active,employee,2026-03-13,,,,2026-03-15,2026-03-21
+E013,Victor Lindqvist,victor.lindqvist@brightpath.example,Engineering,R05,E004,active,contractor,2025-03-06,,,,2025-03-08,2025-03-15
+E014,Ifeoma Nwosu,ifeoma.nwosu@brightpath.example,Engineering,R05,E004,active,employee,2026-02-24,,,,2026-02-26,2026-03-04
+E015,Tariq Aziz,tariq.aziz@brightpath.example,Engineering,R06,E002,active,employee,2025-01-17,,,,2025-01-19,2025-01-23
+E016,Yara Saleh,yara.saleh@brightpath.example,Engineering,R06,E002,active,employee,2025-09-23,,,,2025-09-25,2025-10-02
+E017,Lena Weber,lena.weber@brightpath.example,Engineering,R07,E004,active,employee,2026-08-24,,,,2026-08-26,2026-09-03
+E018,Kofi Asante,kofi.asante@brightpath.example,Data,R08,E002,active,employee,2026-01-12,,,,2026-01-14,2026-01-22
+E019,Ethan Brooks,ethan.brooks@brightpath.example,Data,R08,E002,active,employee,2025-10-06,,,,2025-10-08,2025-10-14
+E020,Grace Kim,grace.kim@brightpath.example,Data,R08,E002,active,employee,2025-04-27,,,,2025-04-29,2025-05-06
+E021,Felix Berg,felix.berg@brightpath.example,Data,R09,E002,active,employee,2025-04-11,,,,2025-04-13,2025-04-17
+E022,Noah Walsh,noah.walsh@brightpath.example,Data,R09,E002,active,employee,2025-05-29,,,,,
+E023,Lucas Costa,lucas.costa@brightpath.example,Sales and Marketing,R10,E003,active,employee,2025-07-06,,,,2025-07-08,2025-07-14
+E024,Aisha Bello,aisha.bello@brightpath.example,Sales and Marketing,R10,E003,active,employee,2026-01-12,,,,2026-01-14,2026-01-24
+E025,Clara Young,clara.young@brightpath.example,Sales and Marketing,R10,E003,active,employee,2025-09-23,,,,2025-09-25,2025-10-02
+E026,Jordan Lee,jordan.lee@brightpath.example,Sales and Marketing,R10,E003,active,employee,2025-05-13,,,,2025-05-15,2025-05-26
+E027,Leila Karimi,leila.karimi@brightpath.example,Sales and Marketing,R10,E003,active,employee,2025-12-14,,,,2025-12-16,2025-12-24
+E028,Arjun Rao,arjun.rao@brightpath.example,Sales and Marketing,R11,E003,active,employee,2025-01-29,,,,2025-01-31,2025-02-03
+E029,Isaac Reyes,isaac.reyes@brightpath.example,Sales and Marketing,R12,E028,active,employee,2025-12-09,,,,2025-12-11,2025-12-14
+E030,Oscar Nilsson,oscar.nilsson@brightpath.example,Sales and Marketing,R12,E028,active,employee,2025-06-29,,R14,2026-06-01,2025-07-01,2025-07-09
+E031,Mateo Ortiz,mateo.ortiz@brightpath.example,Customer Support,R13,E001,active,employee,2025-09-12,,,,2025-09-14,2025-09-21
+E032,Sana Malik,sana.malik@brightpath.example,Customer Support,R14,E031,active,employee,2026-03-03,,,,2026-03-05,2026-03-11
+E033,Marcus Okafor,marcus.okafor@brightpath.example,Customer Support,R14,E031,active,employee,2025-06-19,,,,2025-06-21,2025-06-29
+E034,Rosa Vega,rosa.vega@brightpath.example,Customer Support,R14,E031,active,employee,2025-12-18,,,,2025-12-20,2025-12-30
+E035,Amara Mensah,amara.mensah@brightpath.example,Customer Support,R14,E031,active,employee,2025-09-15,,,,2025-09-17,2025-09-27
+E036,Hiro Sato,hiro.sato@brightpath.example,Finance and HR,R15,E001,active,employee,2026-01-22,,,,2026-01-24,2026-01-31
+E037,Diego Herrera,diego.herrera@brightpath.example,Finance and HR,R16,E036,active,employee,2026-01-24,,,,2026-01-26,2026-02-01
+E038,Omar Haddad,omar.haddad@brightpath.example,Finance and HR,R17,E001,active,employee,2025-03-20,,,,2025-03-22,2025-04-02
+E039,Rafael Silva,rafael.silva@brightpath.example,IT and Security,R18,E002,active,employee,2025-07-04,,,,2025-07-06,2025-07-13
+E040,Nina Petrov,nina.petrov@brightpath.example,IT and Security,R18,E002,active,employee,2025-03-19,,,,2025-03-21,2025-04-02
+E041,Chloe Dubois,chloe.dubois@brightpath.example,Engineering,R06,E002,terminated,employee,2025-04-10,2026-08-15,,,2025-04-12,2025-04-19
+E042,Priya Patel,priya.patel@brightpath.example,Sales and Marketing,R10,E003,terminated,employee,2025-07-19,2026-09-30,,,2025-07-21,2025-07-28
+E043,Hannah Fischer,hannah.fischer@brightpath.example,Engineering,R05,E004,terminated,employee,2025-09-07,2026-05-20,,,2025-09-09,2025-09-16
+E044,Theo Fox,theo.fox@brightpath.example,Data,R08,E002,terminated,employee,2024-09-22,2025-11-01,,,2024-09-24,2024-10-01

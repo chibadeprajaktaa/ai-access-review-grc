@@ -1,0 +1,8 @@
+nhi_id,name,nhi_type,app_id,scopes,vendor,owner_employee_id,created_date,last_used_date,last_rotated_date
+N001,Billing sync service,service_account,PAYMENTS,read_invoices,internal,E036,2025-03-01,2026-11-30,2026-10-02
+N002,Production deploy key,api_key,AWS,deploy_to_production,internal,E015,2025-05-12,2026-12-01,2026-09-20
+N003,Help desk to Slack alerts,oauth_app,HELPDESK,post_ticket_updates,internal,E031,2025-08-02,2026-11-29,2026-11-01
+N004,AI Assistant document connector,ai_agent,AI_CORP,read_shared_drive_docs,Brightpath AI Assistant,E039,2026-02-01,2026-12-01,2026-10-17
+N005,SalesSync Pro (fictional),oauth_app,CRM,read_all_contacts;export_all,SalesSync (fictional),,2025-02-10,2025-11-20,
+N006,test-deploy-bot,service_account,AWS,admin,internal,E044,2024-06-01,2026-11-28,2024-06-01
+N007,MeetMinutes AI note-taker (fictional),ai_agent,GWS,read_all_mail;read_all_calendars;read_all_drive;join_all_meetings,MeetMinutes (fictional),E024,2026-10-05,2026-12-01,2026-10-05
