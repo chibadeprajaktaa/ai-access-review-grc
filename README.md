@@ -32,9 +32,7 @@ Think of it as a regular check of who holds keys to which rooms, and taking back
 
 \## Status
 
-🚧 In progress. \*\*Phase 0 (project setup) complete.\*\*
-
-
+🚧 In progress. \*\*Phase 1 (scope and controls) complete. See \[docs/scope.md](docs/scope.md).
 
 \## Glossary
 

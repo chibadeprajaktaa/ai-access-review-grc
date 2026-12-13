@@ -54,3 +54,47 @@ The part of security that sets the rules (governance), figures out what could go
 
 An AI helper that can carry out tasks, not just answer questions. In this project, each agent has one narrow job, and a human approves anything important.
 
+
+
+
+
+\*\*Shadow AI\*\*
+
+Employees using AI tools the company hasn't approved, often on personal accounts. Like staff taking company files home in their own bag: the company can't see where the files go.
+
+
+
+\*\*Data classification\*\*
+
+Labeling information by how harmful a leak would be (Public, Internal, Confidential, Restricted). Like marking envelopes "open freely" through "eyes only."
+
+
+
+\*\*External system\*\*
+
+Any system the company doesn't own or control, such as a public AI chatbot. Data you put into it is stored by someone else.
+
+
+
+\*\*Acceptable use policy (AUP)\*\*
+
+The written rules for how staff may use a tool, which employees sign. The "house rules" for AI.
+
+
+
+\*\*Data loss prevention (DLP)\*\*
+
+Tools that watch for sensitive data leaving the company, like a security guard checking bags at the exit.
+
+
+
+\*\*Control\*\*
+
+A specific, published rule or safeguard, such as "remove access when someone leaves." Findings are measured against controls.
+
+
+
+\*\*SOC 2\*\*
+
+An independent audit report showing a company protects customer data. Business customers often ask startups for one before signing a contract.
+
