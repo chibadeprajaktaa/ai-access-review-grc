@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# --- Project safety rules ---
+# Never commit real personal data, secrets or keys.
+.env
+*.key
+secrets/
+
+
+
