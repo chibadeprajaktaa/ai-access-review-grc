@@ -32,7 +32,7 @@ Think of it as a regular check of who holds keys to which rooms, and taking back
 
 \## Status
 
-🚧 In progress. \*\*Phase 1 (scope and controls) complete. See \[docs/scope.md](docs/scope.md).
+🚧 In progress. \*\*Phase 2 (role baseline and data blueprint) complete.\*\* See \[docs/rbac-matrix.md](docs/rbac-matrix.md).
 
 \## Glossary
 

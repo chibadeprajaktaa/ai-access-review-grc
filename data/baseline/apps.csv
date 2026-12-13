@@ -1,0 +1,11 @@
+app_id,app_name,purpose,highest_data_class,permission_levels_low_to_high
+GWS,Google Workspace,Email documents and calendar,Confidential,user;admin
+SLACK,Slack,Team chat,Confidential,member;admin
+GITHUB,GitHub,Source code,Confidential,read;write;admin
+AWS,AWS Cloud,Hosts the product and customer data,Restricted,read;developer;admin
+CRM,Salesforce CRM,Customer contacts and deals,Confidential,read;standard;admin
+HELPDESK,HelpDesk (fictional),Customer support tickets,Restricted,agent;admin
+DWH,DataVault Warehouse (fictional),Customer sales data for analytics,Restricted,read_aggregated;read_pii;admin
+PAYROLL,PayrollPro (fictional),Employee salaries and HR records,Restricted,self_service;hr_admin;admin
+PAYMENTS,PayFlow (fictional),Sends money to vendors,Restricted,view;create_payment;approve_payment;admin
+AI_CORP,Brightpath AI Assistant,Approved company AI tool,Confidential,user;admin

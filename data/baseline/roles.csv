@@ -1,0 +1,19 @@
+role_id,role_title,department,headcount,description
+R01,Chief Executive Officer,Leadership,1,Runs the company and approves large payments
+R02,Chief Technology Officer,Leadership,1,Owns technology and cloud infrastructure
+R03,VP of Sales,Leadership,1,Owns the sales team and CRM
+R04,Engineering Manager,Engineering,1,Manages engineers and code repositories
+R05,Software Engineer,Engineering,10,Builds the product
+R06,DevOps Engineer,Engineering,2,Runs cloud infrastructure and deployments
+R07,Engineering Intern,Engineering,1,Learns and contributes small code changes
+R08,Data Scientist,Data,3,Builds analytics models on aggregated customer data
+R09,Data Analyst,Data,2,Creates reports from aggregated data
+R10,Account Executive,Sales and Marketing,5,Sells to new customers
+R11,Marketing Manager,Sales and Marketing,1,Runs marketing campaigns
+R12,Marketing Specialist,Sales and Marketing,2,Creates marketing content
+R13,Support Lead,Customer Support,1,Manages the support team and help desk
+R14,Support Agent,Customer Support,4,Answers customer questions
+R15,Finance Manager,Finance and HR,1,Approves payments and manages finances
+R16,Accountant,Finance and HR,1,Prepares and creates payments
+R17,HR Manager,Finance and HR,1,Manages people records and payroll
+R18,IT and Security Admin,IT and Security,2,Manages company accounts and security tools

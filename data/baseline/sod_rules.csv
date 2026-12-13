@@ -1,0 +1,5 @@
+rule_id,app_a,permission_a,app_b,permission_b,risk_plain_english,control
+SOD01,PAYMENTS,create_payment,PAYMENTS,approve_payment,One person could create and approve their own payment,AC-5
+SOD02,PAYROLL,hr_admin,PAYMENTS,approve_payment,One person could change salaries and approve the payout,AC-5
+SOD03,GWS,admin,PAYROLL,hr_admin,An IT admin could reset HR accounts and change payroll,AC-5
+SOD04,GITHUB,admin,AWS,admin,One person could change code and deploy it to production with no review,AC-5

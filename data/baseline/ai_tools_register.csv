@@ -1,0 +1,4 @@
+tool_id,tool_name,status,allowed_account_type,max_data_class_allowed,owner_role_id,trains_on_company_data,notes
+AI_CORP,Brightpath AI Assistant,approved,corporate,Confidential,R18,no,Company sign-in required; signed AI policy and training required
+AI_NOTE,MeetMinutes AI note-taker (fictional),under_review,corporate,Internal,R18,unknown,Requested by Sales; not yet approved
+PUBLIC_CHATBOTS,Any public AI chatbot on a personal account,restricted,personal,Public,R18,possibly,Only Public data allowed; never company or customer information
