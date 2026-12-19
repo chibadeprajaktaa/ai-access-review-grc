@@ -1,0 +1,26 @@
+finding_id,check,control,record,file,detail,severity
+F001,Unused access,AC-2(3),E010,access.csv,AWS developer last used 2026-05-10 (205 days ago).,Medium
+F002,Access above role baseline,AC-6,E017,access.csv,Engineering Intern has AWS admin; baseline allows none. Approved by: Unknown.,High
+F003,Access kept after transfer,PS-5,E030,access.csv,Moved from Support Agent to Marketing Specialist on 2026-06-01 but still has HELPDESK agent from the old role.,Medium
+F004,Unused access,AC-2(3),E030,access.csv,HELPDESK agent last used 2026-07-03 (151 days ago).,Medium
+F005,Access above role baseline,AC-6,E034,access.csv,Support Agent has DWH read_pii; baseline allows none. Approved by: E031.,High
+F006,Access above role baseline,AC-6,E037,access.csv,Accountant has PAYMENTS approve_payment; baseline allows create_payment. Approved by: E036.,High
+F007,Access above role baseline,AC-6,E038,access.csv,HR Manager has PAYMENTS approve_payment; baseline allows none. Approved by: Unknown.,High
+F008,Former employee still has access,PS-4,E041,access.csv,"Left on 2026-08-15 but still has: AWS admin, GWS user. Used AFTER leaving: AWS on 2026-10-02.",High
+F009,Former employee still has access,PS-4,E042,access.csv,Left on 2026-09-30 but still has: CRM standard.,High
+F010,Shared account,AC-2(9),SHARED-ADMIN,access.csv,Shared login with GWS admin; approved by Unknown. No MFA.,High
+F011,Separation of duties conflict,AC-5 (SOD01),E037,access.csv,One person could create and approve their own payment.,High
+F012,Separation of duties conflict,AC-5 (SOD02),E038,access.csv,One person could change salaries and approve the payout.,High
+F013,SoD conflict permitted by baseline,AC-5 (SOD04),E002,access.csv,"One person could change code and deploy it to production with no review. The role baseline allows both, so confirm it is a documented accepted risk.",Info
+F014,"Risky app, bot or key",AC-2 / AC-2(3) / AC-6 / SA-9,N005,non_human_identities.csv,SalesSync Pro (fictional): no owner; unused for 376 days; credentials never rotated; broad access (read_all_contacts;export_all).,High
+F015,"Risky app, bot or key",PS-4 / AC-2 / AC-6,N006,non_human_identities.csv,test-deploy-bot: owner E044 left on 2025-11-01; credentials not rotated for 913 days; broad access (admin).,High
+F016,"Risky app, bot or key",AC-6 / CM-10 / ISO 42001 A.4.2,N007,non_human_identities.csv,"MeetMinutes AI note-taker (fictional): broad access (read_all_mail;read_all_calendars;read_all_drive;join_all_meetings); AI tool status is 'under_review', not approved.",High
+F017,Risky AI use,CM-10 / ISO 42001 A.4.2 / CM-11,E029,ai_usage_log.csv,AI0009: extension_install of none (Public) to PagePal AI extension (fictional) (personal account): tool is not in the AI tools register; browser extension installed.,Medium
+F018,Risky AI use,CM-10 / ISO 42001 A.4.2 / AC-20,E029,ai_usage_log.csv,AI0011: prompt of customer_list (Confidential) to PagePal AI extension (fictional) (personal account): tool is not in the AI tools register; Confidential data sent from a personal account.,High
+F019,Risky AI use,AC-20 / Data classification,E007,ai_usage_log.csv,AI0024: prompt of source_code (Confidential) to Public AI chatbot (personal account): Confidential data sent from a personal account; Confidential data exceeds this tool's limit (Public).,High
+F020,Blocked AI attempt (control worked),AC-20,E008,ai_usage_log.csv,AI0027: api_key (Restricted) to Public AI chatbot was BLOCKED. No data left; consider a reminder.,Info
+F021,Risky AI use,Data classification,E038,ai_usage_log.csv,AI0029: prompt of salary_data (Restricted) to Brightpath AI Assistant (corporate account): Restricted data exceeds this tool's limit (Confidential).,High
+F022,Risky AI use,AC-20 / Data classification,E032,ai_usage_log.csv,AI0035: file_upload of customer_pii (Restricted) to Public AI chatbot (personal account): Restricted data sent from a personal account; Restricted data exceeds this tool's limit (Public).,High
+F023,Risky AI use,CM-10 / ISO 42001 A.4.2 / AC-20,E036,ai_usage_log.csv,AI0039: file_upload of financial_report (Confidential) to QuickSummarize PDF tool (fictional) (personal account): tool is not in the AI tools register; Confidential data sent from a personal account.,High
+F024,Risky AI use,CM-10 / ISO 42001 A.4.2,E024,ai_usage_log.csv,"AI0040: prompt of meeting_notes (Internal) to MeetMinutes AI note-taker (fictional) (corporate account): tool is still under review, not approved.",Medium
+F025,AI use without signed policy or training,PL-4 / AT-2,E022,employees.csv + ai_usage_log.csv,"Used AI 3 time(s) (AI0005, AI0028, AI0032) without a signed AI policy and/or completed training.",Medium

@@ -15,7 +15,7 @@ Think of it as a regular check of who holds keys to which rooms, and taking back
 - **Design principle:** Least privilege applies to the tools too. AI assistants have no direct access to the repository, the terminal or GitHub, and every action is performed by a human.
 
 ## Status
-🚧 In progress. **Phase 3 (simulated data with planted problems) complete.** See [data/](data/).
+🚧 In progress. **Phase 4 (two checkers built: a rules script and three AI agents) complete.** See [scripts/](scripts/) and [agents/](agents/).
 
 ## Glossary
 New to these terms? See [docs/glossary.md](docs/glossary.md).
