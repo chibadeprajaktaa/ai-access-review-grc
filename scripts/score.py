@@ -108,7 +108,7 @@ with open(REPORTS / "scorecard.md", "w", encoding="utf-8") as f:
     f.write("| Decoys handled correctly | " + " | ".join(
         f"{sum(r['decoys'][i][1].startswith('Correct') for i in auto)} of {len(auto)}"
         + (f" (+{len(decoys) - len(auto)} to check by hand)" if len(auto) < len(decoys) else "") for r in results) + " |\n")
-    f.write("| Extra findings (need human review) | " + " | ".join(str(len(r["extras"])) for r in results) + " |\n")
+    f.write("| Extra findings (need human review) | " + " | ".join(str(len(r["extras"]) + len(r["no_record"])) for r in results) + " |\n")
     f.write("| Total findings (Info items) | " + " | ".join(f"{r['total']} ({r['info']} Info)" for r in results) + " |\n\n")
 
     f.write("## Problem by problem\n\n| ID | Control | Record | What was planted | " + " | ".join(r["name"] for r in results) + " |\n")

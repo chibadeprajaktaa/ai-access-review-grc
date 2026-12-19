@@ -11,7 +11,7 @@ We hid 18 problems and 4 decoys (things that look bad but are fine) in a fiction
 |---|---|---|
 | Planted problems found | **18 of 18** (100%) | **17 of 18** (94%) |
 | Decoys handled correctly | 3 of 3 (+1 to check by hand) | 3 of 3 (+1 to check by hand) |
-| Extra findings (need human review) | 1 | 0 |
+| Extra findings (need human review) | 1 | 1 |
 | Total findings (Info items) | 25 (2 Info) | 21 (2 Info) |
 
 ## Problem by problem

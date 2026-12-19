@@ -24,3 +24,5 @@ Using only the uploaded files, produce a Markdown report with these sections:
 8. **Unknowns:** anything you could not determine. Never guess. Write "Unknown".
 
 Start the report with the line: `SIMULATED DATA | Inventory as of 2026-12-01`.
+
+Answer only as text in this chat. Do not create documents, canvases, dashboards, artifacts, files or tasks, and do not search or use past chats.

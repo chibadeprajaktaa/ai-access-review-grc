@@ -18,3 +18,5 @@ Produce three things, each in its own code block so the owner can save them:
 3. **Dashboard** (`DASHBOARD.md`) written for a non-technical business owner: total findings; how many revoked, reduced, retained, accepted as risk and still pending; the top remaining risks (taken only from the review agent's findings); a short timeline of the review; and the folder where the evidence is kept. Start with the line `SIMULATED DATA`.
 
 Any finding the owner did not mention must be recorded as **Pending Review**.
+
+Answer only as text in this chat. Do not create documents, canvases, dashboards, artifacts, files or tasks, and do not search or use past chats.
